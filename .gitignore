@@ -1,0 +1,15 @@
+# 默认忽略文件，允许 Git 继续查找各级子目录
+*
+!*/
+
+# 保留 Git 忽略规则、Python 源码和 Markdown 文档
+!/.gitignore
+!*.py
+!*.md
+
+# 排除本地开发环境和缓存
+.idea/
+.vscode/
+.venv/
+venv/
+__pycache__/
